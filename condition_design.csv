@@ -1,0 +1,11 @@
+Condition type,Business meaning,Standard reference/pattern,Proposed key,Access sequence,Design notes,Account determination
+ZPR0,Base price,PR00 pattern,Customer/material; price list/material; sales org/material; material,ZPR1,Gross price; most specific access first,ERL candidate; validate VKOA
+ZK04,Material discount,K004 pattern,Material,ZK04,SKU-specific discount,ERS candidate; validate VKOA
+ZK05,Customer/material discount,K005 pattern,Customer + material,ZK05,Negotiated customer-product discount,ERS candidate; validate VKOA
+ZK07,Customer discount,K007 pattern,Customer,ZK07,Strategic customer discount,ERS candidate; validate VKOA
+ZK20,Material/price-group discount,K020 pattern,Material + customer price group,ZK20,Wholesale tier discount,ERS candidate; validate VKOA
+ZR01,Regional discount,Custom,Region + sales area,ZR01,Regional campaign,ERS candidate; validate VKOA
+ZMGR,Material-group discount,Custom,Material pricing group,ZMGR,Category campaign,ERS candidate; validate VKOA
+ZVOL,Order-value scale discount,Custom,Sales area; header/group scale,ZVOL,Order value incentive,ERS candidate; validate VKOA
+ZNEW,New customer promotion,Custom,Eligible customer + validity,ZNEW,First orders campaign; eligibility logic required,ERS candidate; validate VKOA
+FI cash discount,Early payment discount,FI payment terms,Payment terms and clearing,N/A,Cash discount at payment/clearing; not SD order price,FI cash discount accounts

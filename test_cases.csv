@@ -1,0 +1,16 @@
+Test ID,Scenario,Test setup,Expected result,Priority
+PR-001,Base price exact key,Create order with customer/material record and fallback record,Most specific access wins; pricing analysis shows selected record,High
+PR-002,Base price fallback,Remove exact key; retain material fallback,Fallback price is selected,High
+PR-003,Material discount,Eligible SKU and valid record,Only eligible material receives ZK04,High
+PR-004,Customer/material,Target customer and SKU,ZK05 only applies to exact combination,High
+PR-005,Customer discount,Eligible customer with multiple materials,ZK07 applies according to approved exclusions,High
+PR-006,Price group,Change customer price group,ZK20 follows assigned price group,Medium
+PR-007,Regional,Test customers in two regions,ZR01 only applies to eligible region/sales area,Medium
+PR-008,Material group,Test materials across pricing groups,ZMGR applies only to eligible group,Medium
+PR-009,Order scale boundary,"Test below, at and above thresholds",Correct scale tier and basis are selected,High
+PR-010,New customer orders,Test eligible orders 1 through 4,Promotion stops after approved eligible-order count,High
+PR-011,Discount stacking,Apply multiple valid discounts,Cumulative/exclusive policy and cap are enforced,High
+PR-012,Validity,Test before/during/after validity,Only valid records apply,High
+PR-013,Billing FI posting,Complete order-to-billing cycle,"Revenue, discount and tax accounts post correctly",High
+PR-014,Returns,Create return/credit memo scenario,Pricing reversal follows approved policy,High
+PR-015,Rounding/currency,Test currency and UoM conversion,Expected currency precision and rounding,Medium

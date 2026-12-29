@@ -1,0 +1,8 @@
+flowchart LR
+ A[Gross base price] --> B[Material discount]
+ B --> C[Customer-material discount]
+ C --> D[Customer / price-group discount]
+ D --> E[Regional / material-group promotion]
+ E --> F[Order-value or new-customer promotion]
+ F --> G[Net value before tax]
+ H[FI early-payment discount] -.-> I[Payment clearing stage]

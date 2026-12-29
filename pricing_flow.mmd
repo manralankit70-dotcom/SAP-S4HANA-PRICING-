@@ -1,0 +1,18 @@
+flowchart TD
+ A[Sales order created] --> B[Determine sales area and pricing procedure]
+ B --> C[Customer pricing procedure + document pricing procedure]
+ C --> D[Pricing procedure ZRVAA01]
+ D --> E[ZPR0 gross base price]
+ E --> F[Run discount condition access]
+ F --> G{Eligible conditions?}
+ G -->|Yes| H[Apply ZK04 / ZK05 / ZK07 / ZK20]
+ G -->|Yes| I[Apply ZR01 / ZMGR / ZVOL / ZNEW as approved]
+ G -->|No| J[No discount]
+ H --> K[Discount exclusion / cap / subtotal checks]
+ I --> K
+ J --> K
+ K --> L[Freight and tax determination]
+ L --> M[Net value in sales order]
+ M --> N[Delivery and PGI]
+ N --> O[Billing]
+ O --> P[VKOA and FI accounting validation]
